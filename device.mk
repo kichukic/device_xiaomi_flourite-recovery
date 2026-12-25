@@ -24,7 +24,6 @@ PRODUCT_PACKAGES += \
 # Update engine / OTA
 PRODUCT_PACKAGES += \
     update_engine \
-    update_engine_sideload \
     update_verifier
 
 PRODUCT_PACKAGES_DEBUG += \

@@ -87,3 +87,6 @@ on early-fs
 
 on boot
     setprop sys.usb.config adb
+
+    insmod /vendor/lib/modules/xiaomi_touch.ko
+    insmod /vendor/lib/modules/nt38771_touch.ko
