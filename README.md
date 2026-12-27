@@ -35,6 +35,14 @@ Display                 | 6.83" CrystalRes AMOLED, 120Hz, 1280x2772
 - [x] Custom splash
 - [x] WLAN
 
+## Android 17 notes
+- Touch modules are bundled and loaded from the recovery ramdisk (built for 6.1.182).
+- `update_engine_sideload` and `snapuserd` are from Android 17.
+- `ue17` uses the recovery's own libbinder.
+- Tested: RR 17 installed over RR 17, boots. Switching from another ROM is not tested yet.
+
+Based on chkndrp's tree.
+
 ## How to build
 OrangeFox provides a guide to syncing and building the recovery at this page [here](https://wiki.orangefox.tech/dev/building).
 For support with building, refer to [their discord server](https://discord.gg/GpYTArw22N) after reading the [rules](https://wiki.orangefox.tech/telegram_rules).
