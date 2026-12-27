@@ -39,7 +39,7 @@ Display                 | 6.83" CrystalRes AMOLED, 120Hz, 1280x2772
 - Touch modules are bundled and loaded from the recovery ramdisk (built for 6.1.182).
 - `update_engine_sideload` and `snapuserd` are from Android 17.
 - `ue17` uses the recovery's own libbinder.
-- Tested: RR 17 installed over RR 17, boots. Switching from another ROM is not tested yet.
+- Stable: tested on real hardware (Global variant), including switching from another ROM.
 
 Based on chkndrp's tree.
 
